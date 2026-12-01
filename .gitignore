@@ -1,2 +1,8 @@
 # MonoLisa: licenza personale, non va pubblicato
 fonts/
+
+# Tooling Node (commitlint, semantic-release)
+node_modules/
+
+# Ambiente Python per build_pdf.py
+.venv/
