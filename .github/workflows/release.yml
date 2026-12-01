@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Il PDF viene preso dal repo: in CI i font MonoLisa non ci sono, quindi niente build.
+      - name: Verifica che il PDF esista
+        run: test -f Matteo_Bonanno_CV.pdf
+
+      - name: Crea la Release con il PDF allegato
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" Matteo_Bonanno_CV.pdf \
+            --title "CV $GITHUB_REF_NAME" \
+            --notes "CV di Matteo Bonanno, versione $GITHUB_REF_NAME." \
+            --latest
