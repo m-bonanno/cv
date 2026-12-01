@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matteo Bonanno - CV</title>
+<style>
+@font-face{font-family:'MonoLisaCode';src:url(fonts/MonoLisaCode-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'MonoLisaCode';src:url(fonts/MonoLisaCode-Medium.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'MonoLisaCode';src:url(fonts/MonoLisaCode-SemiBold.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'MonoLisaText';src:url(fonts/MonoLisaText-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'MonoLisaText';src:url(fonts/MonoLisaText-Medium.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'MonoLisaText';src:url(fonts/MonoLisaText-SemiBold.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+:root{--f-code:'MonoLisaCode',ui-monospace,monospace;--f-text:'MonoLisaText',system-ui,sans-serif}
+body{margin:0;background:#ffffff}
+a{color:#0F5F5F;text-decoration:none}a:hover{color:#0A4444;text-decoration:underline}
+.sec{margin:0 0 14px;padding-bottom:6px;border-bottom:1px solid #D3DADA;font-family:var(--f-code);font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase}
+.row{display:grid;grid-template-columns:134px minmax(0,1fr);column-gap:20px}
+.when{font-family:var(--f-code);font-size:11.5px;line-height:21px;color:#4A5560}
+.where{font-size:12px;line-height:17px;color:#5A6470}
+.role{margin:0;font-size:14.5px;line-height:21px;font-weight:600}
+.txt{margin:4px 0 0;font-size:13px;line-height:19px}
+.bul{margin:6px 0 0;padding:0 0 0 15px}
+.bul li{margin:0 0 3px;font-size:13px;line-height:19px}
+.bul li::marker{color:#0F5F5F}
+.stack{margin:5px 0 0;font-size:12px;line-height:17px;color:#4A5560}
+.stack b{font-weight:600;color:#3A444E}
+.lbl{font-size:12.5px;line-height:19px;font-weight:600;color:#3A444E}
+.val{font-size:13px;line-height:19px}
+
+@page{size:A4;margin:0}
+.page{break-after:page}
+.page:last-child{break-after:auto}
+@media screen{body{background:#e9eded}.page{margin:24px auto;box-shadow:0 2px 12px rgba(0,0,0,.12)}}
+</style>
+</head>
+<body>
+<div class="page">
+<div style="position: relative; width: 794px; height: 1123px; box-sizing: border-box; padding: 52px 60px 56px; display: flex; flex-direction: column; gap: 24px; font-family: var(--f-text); color: #16181D; background: #ffffff; overflow: hidden">
+
+<header style="padding-bottom: 20px; border-bottom: 2px solid #0F5F5F; display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: var(--f-code); font-size: 34px; line-height: 42px; font-weight: 600; letter-spacing: -0.02em">Matteo Bonanno</h1>
+<p style="margin: 0; font-size: 16px; line-height: 23px; font-weight: 500; color: #0F5F5F">Senior Back-end Developer <span style="font-weight: 400; color: #4A5560">· PHP/Laravel · Full Remote</span></p>
+<p style="margin: 8px 0 0; font-size: 10.75px; line-height: 16px; color: #3A444E; white-space: nowrap">Italia (CET) <span style="color: #9AA4AE">·</span> +39 349 462 1982 <span style="color: #9AA4AE">·</span> <a href="mailto:matteobonanno1990@gmail.com">matteobonanno1990@gmail.com</a> <span style="color: #9AA4AE">·</span> <a href="https://github.com/m-bonanno">github.com/m-bonanno</a> <span style="color: #9AA4AE">·</span> <a href="https://www.linkedin.com/in/notsosnake/">linkedin.com/in/notsosnake</a></p>
+</header>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Profilo</h2>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 20px">
+<p style="margin: 0">Sviluppo software da oltre 9 anni, soprattutto backend con PHP e Laravel: API, refactoring di codice legacy, architettura (SOLID, Clean Architecture, DDD dove ha senso) e pipeline CI/CD.</p>
+<p style="margin: 0">Negli ultimi mesi lavoro molto con agenti AI per lo sviluppo. Mi interessa meno la velocità e più il processo che rende il loro output verificabile e affidabile.</p>
+<p style="margin: 0">Due progetti personali mostrano come lavoro: Budojo, app desktop per accademie di arti marziali (Laravel, Angular, Electron), e Scia, download manager open source per Windows (Electron, TypeScript, React). Entrambi sviluppati con agenti AI, test-driven e con CI/CD.</p>
+<p style="margin: 0">Fuori dal codice sono cintura nera e istruttore di Brazilian Jiu-Jitsu: una disciplina che mi ha insegnato costanza, attenzione ai dettagli e a imparare dagli errori.</p>
+</div>
+</section>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Esperienze</h2>
+<div style="display: flex; flex-direction: column; gap: 20px">
+
+<article class="row">
+<div><div class="when">02/2026 - oggi</div><div class="where">Milano · Full Remote</div></div>
+<div>
+<h3 class="role">Back-end Developer <span style="font-weight: 500; color: #0F5F5F">· Fantaking Interactive</span></h3>
+<ul class="bul">
+<li>Sviluppo e manutenzione di servizi RESTful, code di messaggi e processi asincroni.</li>
+<li>Refactoring e upgrade di codice legacy secondo i principi SOLID e i design pattern, per migliorare qualità e manutenibilità.</li>
+<li>Integrazione di LLM (Claude, ChatGPT) nei flussi di sviluppo.</li>
+</ul>
+<p class="stack"><b>Stack:</b> PHP, Laravel, PHPUnit</p>
+</div>
+</article>
+
+<article class="row">
+<div><div class="when">11/2024 - 01/2026</div><div class="where">Perugia · Full Remote</div></div>
+<div>
+<h3 class="role">Back-end Developer <span style="font-weight: 500; color: #0F5F5F">· ParkingMyCar</span></h3>
+<ul class="bul">
+<li>Sviluppo di funzionalità back-end per servizi RESTful in PHP (Yii) e TypeScript (NestJS).</li>
+<li>Implementazione di pipeline CI/CD con GitHub Actions, riducendo il tempo dall'apertura della pull request al rilascio in produzione.</li>
+<li>Progettazione e manutenzione dell'infrastruttura cloud su Azure, con Docker e Terraform.</li>
+<li>Refactoring e upgrade del codice legacy Yii.</li>
+</ul>
+<p class="stack"><b>Stack:</b> PHP, Yii, PHPUnit, TypeScript, NestJS, Jest, GitHub Actions, Docker, Azure, Terraform</p>
+</div>
+</article>
+
+<article class="row">
+<div><div class="when">01/2022 - 11/2024</div><div class="where">Milano · Full Remote</div></div>
+<div>
+<h3 class="role">Back-end Developer <span style="font-weight: 500; color: #0F5F5F">· Jobtech</span></h3>
+<ul class="bul">
+<li>Progettazione e sviluppo di microservizi e API RESTful con design pattern e principi SOLID.</li>
+<li>Sviluppo di script di parsing per immagini e documenti tramite OCR.</li>
+<li>Coordinamento di un mini team di 3 sviluppatori in ambiente Agile (Scrum).</li>
+</ul>
+<p class="stack"><b>Stack:</b> PHP, Laravel, PHPUnit, Python</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<p style="position: absolute; right: 60px; bottom: 28px; margin: 0; font-family: var(--f-code); font-size: 10.5px; line-height: 14px; color: #5A6470">1 / 2</p>
+</div>
+</div>
+<div class="page">
+<div style="position: relative; width: 794px; height: 1123px; box-sizing: border-box; padding: 52px 60px 56px; display: flex; flex-direction: column; gap: 18px; font-family: var(--f-text); color: #16181D; background: #ffffff; overflow: hidden">
+
+<header style="padding-bottom: 10px; border-bottom: 2px solid #0F5F5F; display: flex; align-items: baseline; justify-content: space-between; gap: 16px">
+<p style="margin: 0; font-family: var(--f-code); font-size: 18px; line-height: 24px; font-weight: 600">Matteo Bonanno</p>
+<p style="margin: 0; font-size: 13px; line-height: 19px; font-weight: 500; color: #0F5F5F">Senior Back-end Developer</p>
+</header>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Esperienze</h2>
+<article class="row">
+<div><div class="when">09/2017 - 12/2021</div><div class="where">Corciano · in sede</div></div>
+<div>
+<h3 class="role">Software Engineer <span style="font-weight: 500; color: #0F5F5F">· TGS Srl</span></h3>
+<ul class="bul">
+<li>Progettazione, sviluppo e rilascio di applicazioni web ibride collegate a software retail.</li>
+<li>Progettazione, gestione e manutenzione dell'infrastruttura applicativa.</li>
+</ul>
+<p class="stack"><b>Stack:</b> PHP, Laravel, PHPUnit, JavaScript, Vue.js, Electron, Python (Scrapy, Selenium, Beautiful Soup)</p>
+</div>
+</article>
+</section>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Progetti personali</h2>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<article class="row">
+<div><div class="when">04/2026 - oggi</div><div class="where"><a href="https://github.com/Budojo/budojo">GitHub</a></div></div>
+<div>
+<h3 class="role">Budojo <span style="font-weight: 500; color: #0F5F5F">· Gestionale per accademie di arti marziali</span></h3>
+<p class="txt">Sostituisce i fogli Excel nelle accademie di arti marziali: atleti, documenti cifrati, presenze, pagamenti e cinture. App desktop Windows (SPA Angular e API Laravel in Electron con PHP integrato), in uso nella mia accademia. Sviluppata con un agente AI (Claude Code), con TDD e CI/CD.</p>
+<p class="stack"><b>Stack:</b> Laravel 13, PHP 8.4, Sanctum, SQLite, Angular 21, PrimeNG, OpenAPI, Electron, Docker, Pest, PHPStan livello 9, Vitest, Cypress, semantic-release</p>
+</div>
+</article>
+<article class="row">
+<div><div class="when">11/2026 - oggi</div><div class="where"><a href="https://github.com/m-bonanno/scia">GitHub</a></div></div>
+<div>
+<h3 class="role">Scia <span style="font-weight: 500; color: #0F5F5F">· Download manager per Windows e Linux</span></h3>
+<p class="txt">Download manager open source (MIT) per Windows e Linux: download su più connessioni con ripresa, coda con limiti di velocità, estrazione video con yt-dlp e aggiornamento automatico. Sviluppato con agenti AI, test-driven e con CI/CD; in beta pubblica.</p>
+<p class="stack"><b>Stack:</b> TypeScript, Electron, React, Node.js, yt-dlp</p>
+</div>
+</article>
+</div>
+</section>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Competenze</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: 134px minmax(0, 1fr); gap: 6px 20px">
+<dt class="lbl">Back-end</dt><dd class="val" style="margin: 0">PHP, Laravel, Yii, TypeScript, NestJS, Python</dd>
+<dt class="lbl">Database e code</dt><dd class="val" style="margin: 0">MySQL, Redis, Laravel Horizon, SQLite, Prisma</dd>
+<dt class="lbl">Testing e qualità</dt><dd class="val" style="margin: 0">PHPUnit, Pest, Jest, Vitest, Cypress, PHPStan</dd>
+<dt class="lbl">DevOps e cloud</dt><dd class="val" style="margin: 0">Docker, GitHub Actions, Azure, Terraform</dd>
+<dt class="lbl">Front-end</dt><dd class="val" style="margin: 0">JavaScript, Angular, React, Vue.js, Electron</dd>
+<dt class="lbl">Strumenti</dt><dd class="val" style="margin: 0">GitHub, Bitbucket, Jira, YouTrack, ClickUp · Agile (Scrum)</dd>
+<dt class="lbl">Lingue</dt><dd class="val" style="margin: 0">Italiano (madrelingua) · Inglese (B2) · Cinese (HSK 3)</dd>
+</dl>
+</section>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Formazione</h2>
+<div class="row">
+<div><div class="when">2014 - 2017</div></div>
+<div>
+<h3 class="role">Laurea triennale <span style="font-weight: 500; color: #0F5F5F">· Università degli Studi di Perugia</span></h3>
+<p class="txt" style="color: #3A444E">Dipartimento di Matematica e Informatica · Tesi: "Nuovi trend nei file system distribuiti"</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="sec" style="color: #0F5F5F">Pubblicazioni</h2>
+<div class="row">
+<div><div class="when">10/2023</div></div>
+<div>
+<p style="margin: 0; font-size: 13.5px; line-height: 21px; font-weight: 600"><a href="https://medium.com/@jobtech/c%C3%A8-un-po-di-brazilian-jiu-jitsu-nello-sviluppo-software-e-viceversa-de5dc638c982">C'è un po' di Brazilian Jiu-Jitsu nello sviluppo software. E viceversa.</a></p>
+<p class="txt" style="margin-top: 0; color: #4A5560">Medium, @jobtech</p>
+</div>
+</div>
+</section>
+
+<p style="position: absolute; right: 60px; bottom: 28px; margin: 0; font-family: var(--f-code); font-size: 10.5px; line-height: 14px; color: #5A6470">2 / 2</p>
+</div>
+</div>
+</body>
+</html>
